@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CiberHigiene</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>CiberHigiene</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#cursos">Cursos</a>
+    <a href="#simulador">Simulador</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <h2>Protege tu identidad digital</h2>
+  <p>Cursos y herramientas para evitar fraudes, robos de identidad y phishing.</p>
+</section>
+
+<section id="login">
+  <h3>Iniciar Sesión</h3>
+  <input type="text" id="user" placeholder="Usuario">
+  <button onclick="login()">Entrar</button>
+</section>
+
+<section id="simulador" style="display:none;">
+  <h3>Simulador de Phishing</h3>
+  <p id="correo"></p>
+  <button onclick="marcar('phishing')">Phishing</button>
+  <button onclick="marcar('legit')">Legítimo</button>
+  <p id="resultado"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
